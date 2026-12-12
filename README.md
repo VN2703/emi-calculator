@@ -14,7 +14,7 @@ A loan EMI calculator built with React and Vite.
 ## Validation rules
 - Loan amount must be more than 0
 - Interest rate must be between 0 and 50
-- Months must be a whole number above 0
+- Months must be a whole number from 1 to 360
 
 ## Assumptions
 - Interest rate is per year, tenure is in months
